@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volcanoes: Earth's Firepower - Winners Higher Secondary School</title>
+    
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom Font Import - Inter is the default Google font */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        /* Apply Inter font and smooth scrolling */
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #f7f9fc; 
+        }
+        
+        /* Custom styling for a vibrant, professional look */
+        .gradient-bg-header {
+            /* Strong, fiery gradient */
+            background: linear-gradient(135deg, #a73737 0%, #302b63 100%); 
+        }
+
+        .section-title {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 8px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background-color: #d9534f; /* Accent color under title */
+            border-radius: 2px;
+        }
+
+        /* Responsive Image Styling with Hover Effects */
+        .volcano-visual {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            /* Ensure the SVG container itself is visible */
+            display: block;
+        }
+        .volcano-visual:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 25px -5px rgba(217, 83, 79, 0.3), 0 8px 10px -6px rgba(217, 83, 79, 0.2);
+        }
+        
+        /* Specific Placeholder Color Styles (now used for SVG backgrounds) */
+        .placeholder-cross-section { background-color: #333333; }
+        .placeholder-tectonic { background-color: #2A3F5A; }
+        .placeholder-shield { background-color: #4a8c6a; }
+        .placeholder-strato { background-color: #8c2d2a; }
+        .placeholder-cinder { background-color: #cc6600; }
+        .placeholder-eruption-comp { background-color: #cc0000; }
+        .placeholder-pyroclastic { background-color: #222531; }
+        .placeholder-barren { background-color: #4A4E69; }
+
+        /* Gallery SVG Container Height */
+        .gallery-svg-container {
+            height: 192px; /* h-48 */
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+            <div class="flex items-center">
+                <span class="text-xl font-extrabold text-[#d9534f] tracking-tight mr-2">WHS</span>
+                <h1 class="text-xl font-semibold text-gray-900">Volcano Education Portal</h1>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#definition" class="text-gray-600 hover:text-red-500 transition duration-150">Basics</a>
+                <a href="#types" class="text-gray-600 hover:text-red-500 transition duration-150">Types</a>
+                <a href="#mechanics" class="text-gray-600 hover:text-red-500 transition duration-150">Eruptions</a>
+                <a href="#india" class="text-gray-600 hover:text-red-500 transition duration-150">India Focus</a>
+                <a href="#gallery" class="text-gray-600 hover:text-red-500 transition duration-150">Gallery</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg-header py-16 md:py-32 text-white text-center shadow-xl relative bg-fixed">
+        <div class="absolute inset-0 bg-black opacity-40"></div> <!-- Overlay for text readability -->
+        <div class="max-w-4xl mx-auto px-6 relative z-10">
+            <h2 class="text-4xl sm:text-6xl font-extrabold mb-4 leading-tight">
+                Earth's Firepower: Understanding <span class="text-yellow-300">Volcanoes</span>
+            </h2>
+            <p class="text-xl sm:text-2xl font-light mb-8">
+                A comprehensive learning resource by WINNERS HIGHER SECONDARY SCHOOL, KOLLAM.
+            </p>
+            <a href="#definition" class="inline-block bg-white text-red-600 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-100 transition duration-300 transform hover:scale-105">
+                Start Learning Now
+            </a>
+        </div>
+    </section>
+
+    <!-- 1. The Basics Section -->
+    <section id="definition" class="py-16 lg:py-24 max-w-7xl mx-auto px-6">
+        <h3 class="text-4xl font-extrabold text-center mb-12 section-title text-gray-900">
+            1. The Basics: What is a Volcano?
+        </h3>
+        
+        <div class="grid md:grid-cols-2 gap-12 items-center mb-12">
+            <!-- Text Content -->
+            <div>
+                <p class="text-lg mb-6 leading-relaxed">
+                    A **volcano** is essentially an opening in the Earth's crust that allows hot, molten rock, ash, and gases to escape from below the surface. They are incredible geological structures that show us the immense heat and pressure contained deep within our planet.
+                </p>
+                <div class="bg-blue-50 border-l-4 border-blue-500 p-4 rounded-lg shadow-md mb-6">
+                    <p class="font-semibold text-blue-800">Key Terms to Know:</p>
+                    <ul class="list-disc list-inside text-blue-700 mt-2 space-y-1">
+                        <li><strong class="text-blue-900">Magma:</strong> Molten rock *inside* the Earth.</li>
+                        <li><strong class="text-blue-900">Lava:</strong> Molten rock that has erupted and is *outside* the Earth.</li>
+                        <li><strong class="text-blue-900">Vent:</strong> The main opening where material escapes.</li>
+                    </ul>
+                </div>
+                <p class="text-lg leading-relaxed">
+                    Volcanoes are usually found where **tectonic plates** meet, particularly along the "Ring of Fire," a path around the Pacific Ocean characterized by frequent earthquakes and volcanic eruptions.
+                </p>
+            </div>
+            
+            <!-- Volcano Cross-Section SVG Diagram -->
+            <div class="bg-white p-6 rounded-xl volcano-visual shadow-xl placeholder-cross-section">
+                <svg viewBox="0 0 500 450" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Magma Chamber (Orange/Red) -->
+                    <ellipse cx="250" cy="420" rx="150" ry="50" fill="#cc3300" />
+                    <text x="250" y="420" text-anchor="middle" fill="#fff" font-size="20">MAGMA</text>
+                    
+                    <!-- Earth's Crust (Brown/Gray) -->
+                    <rect x="0" y="250" width="500" height="200" fill="#654321" />
+
+                    <!-- Volcano Cone (Dark Gray) -->
+                    <path d="M150 250 L250 50 L350 250 Z" fill="#444" stroke="#000" stroke-width="2" />
+
+                    <!-- Pipe/Vent (Yellow/Orange path) -->
+                    <path d="M245 400 L240 250 Q250 150 260 250 L255 400 Z" fill="#ff6600" />
+
+                    <!-- Crater (Ash cloud) -->
+                    <circle cx="250" cy="50" r="15" fill="#aaa" />
+                    <path d="M250 50 Q200 0 250 -50 Q300 0 250 50 Z" fill="#999" opacity="0.7" />
+                    
+                    <!-- Labels -->
+                    <text x="360" y="150" fill="#fff" font-size="16">Vent</text>
+                    <text x="100" y="320" fill="#fff" font-size="16">Crust</text>
+                </svg>
+                <p class="text-center text-sm mt-3 text-white font-semibold">
+                    <strong class="text-yellow-400">Diagram Visualization:</strong> The internal structure showing the magma chamber, pipe, vent, and cone.
+                </p>
+            </div>
+        </div>
+
+        <!-- Tectonic Plates SVG Diagram (Full Width) -->
+        <div class="max-w-4xl mx-auto mt-16 text-center">
+            <div class="bg-white p-6 rounded-xl volcano-visual shadow-xl placeholder-tectonic">
+                <svg viewBox="0 0 700 350" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Plate 1 (Oceanic) -->
+                    <rect x="0" y="150" width="350" height="200" fill="#5F9EA0" />
+                    <text x="175" y="250" text-anchor="middle" fill="#fff" font-size="24">OCEANIC PLATE</text>
+                    
+                    <!-- Plate 2 (Continental) -->
+                    <rect x="350" y="100" width="350" height="250" fill="#B8860B" />
+                    <text x="525" y="250" text-anchor="middle" fill="#fff" font-size="24">CONTINENTAL PLATE</text>
+
+                    <!-- Subduction Zone -->
+                    <path d="M350 150 L350 350" stroke="#fff" stroke-width="5" stroke-dasharray="10" />
+
+                    <!-- Mantle/Magma Plume (Deep Red) -->
+                    <path d="M250 350 Q300 280 350 200" fill="none" stroke="#FF4500" stroke-width="10" />
+                    <path d="M350 200 Q400 250 450 350" fill="none" stroke="#FF4500" stroke-width="10" />
+                    
+                    <!-- Volcano on Continental Plate -->
+                    <path d="M450 100 L500 20 L550 100 Z" fill="#444" stroke="#000" stroke-width="2" />
+                </svg>
+                <p class="text-center text-sm mt-3 text-white font-semibold">
+                    <strong class="text-yellow-400">Global View:</strong> Volcanoes often form where one tectonic plate subducts (slides) beneath another.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Types of Volcanoes Section -->
+    <section id="types" class="py-16 lg:py-24 bg-white">
+        <h3 class="text-4xl font-extrabold text-center mb-12 section-title text-gray-900">
+            2. Classifying Earth's Giants
+        </h3>
+        
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+            
+            <!-- Shield Volcano -->
+            <div class="bg-gray-50 p-6 rounded-xl shadow-lg border-t-4 border-green-500 transition duration-300 hover:shadow-xl">
+                <h4 class="text-2xl font-bold text-green-700 mb-3">Shield Volcano</h4>
+                <p class="text-sm font-semibold text-gray-600 mb-4">The Gentle Giant</p>
+                <div class="placeholder-shield p-3 rounded-lg mb-4 volcano-visual">
+                    <!-- Shield Volcano SVG -->
+                    <svg viewBox="0 0 300 150" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0 100 C 50 110, 250 110, 300 100 L 300 150 L 0 150 Z" fill="#78B39B" />
+                        <path d="M0 100 C 50 90, 250 90, 300 100" fill="#6BBF8C" />
+                        <circle cx="150" cy="98" r="5" fill="#a73737" />
+                        <text x="150" y="80" text-anchor="middle" fill="#fff" font-size="14">Gentle Slope</text>
+                    </svg>
+                </div>
+                <p class="mb-4">
+                    Named for their resemblance to a warrior's shield lying on the ground. They are built almost entirely of fluid **lava flows** (low viscosity).
+                </p>
+                <ul class="list-disc list-inside text-sm space-y-1 text-gray-700">
+                    <li>**Shape:** Broad and gently sloping.</li>
+                    <li>**Eruption:** Non-explosive, steady lava flow.</li>
+                    <li>**Example:** Mauna Loa in Hawaii.</li>
+                </ul>
+            </div>
+
+            <!-- Composite Volcano -->
+            <div class="bg-gray-50 p-6 rounded-xl shadow-lg border-t-4 border-red-500 transition duration-300 hover:shadow-xl">
+                <h4 class="text-2xl font-bold text-red-700 mb-3">Composite Volcano (Stratovolcano)</h4>
+                <p class="text-sm font-semibold text-gray-600 mb-4">The Classic Cone</p>
+                <div class="placeholder-strato p-3 rounded-lg mb-4 volcano-visual">
+                    <!-- Composite Volcano SVG -->
+                    <svg viewBox="0 0 300 150" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M100 150 L150 50 L200 150 Z" fill="#B34C4C" />
+                        <path d="M100 150 L150 50 L200 150 Z" fill="none" stroke="#7A3F3F" stroke-width="4" />
+                        <!-- Layer lines (strata) -->
+                        <line x1="110" y1="130" x2="190" y2="130" stroke="#7A3F3F" stroke-width="1" />
+                        <line x1="120" y1="115" x2="180" y2="115" stroke="#7A3F3F" stroke-width="1" />
+                        <text x="150" y="100" text-anchor="middle" fill="#fff" font-size="14">Steep Sides</text>
+                        <path d="M150 50 Q130 30 170 30 Q150 50 150 50 Z" fill="#999" />
+                    </svg>
+                </div>
+                <p class="mb-4">
+                    These are the most iconic and dangerous types. They have steep, symmetrical cones built of alternating layers of lava, ash, and debris.
+                </p>
+                <ul class="list-disc list-inside text-sm space-y-1 text-gray-700">
+                    <li>**Shape:** Steep, symmetrical cone.</li>
+                    <li>**Eruption:** Highly explosive and destructive.</li>
+                    <li>**Example:** Mount Fuji (Japan).</li>
+                </ul>
+            </div>
+
+            <!-- Cinder Cone Volcano -->
+            <div class="bg-gray-50 p-6 rounded-xl shadow-lg border-t-4 border-yellow-600 transition duration-300 hover:shadow-xl">
+                <h4 class="text-2xl font-bold text-yellow-800 mb-3">Cinder Cone Volcano</h4>
+                <p class="text-sm font-semibold text-gray-600 mb-4">The Smallest and Simplest</p>
+                <div class="placeholder-cinder p-3 rounded-lg mb-4 volcano-visual">
+                    <!-- Cinder Cone SVG -->
+                    <svg viewBox="0 0 300 150" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M120 150 L150 110 L180 150 Z" fill="#D97706" />
+                        <path d="M100 150 L150 70 L200 150 Z" fill="#EAB308" />
+                        <path d="M100 150 L150 70 L200 150" fill="none" stroke="#92400E" stroke-width="4" />
+                        <circle cx="150" cy="75" r="8" fill="#5A2E0E" />
+                        <text x="150" y="130" text-anchor="middle" fill="#fff" font-size="14">Small Cone</text>
+                    </svg>
+                </div>
+                <p class="mb-4">
+                    The simplest type, built from particles and blobs of congealed lava ejected from a single vent.
+                </p>
+                <ul class="list-disc list-inside text-sm space-y-1 text-gray-700">
+                    <li>**Shape:** Steep sides, bowl-shaped crater.</li>
+                    <li>**Eruption:** Violent but generally short-lived.</li>
+                    <li>**Example:** Parícutin (Mexico).</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 3. Eruption Mechanism Section -->
+    <section id="mechanics" class="py-16 lg:py-24 max-w-7xl mx-auto px-6">
+        <h3 class="text-4xl font-extrabold text-center mb-12 section-title text-gray-900">
+            3. The Eruption Mechanism
+        </h3>
+
+        <div class="grid md:grid-cols-2 gap-12 items-center mb-12">
+            
+            <!-- Text Content -->
+            <div class="order-2 md:order-1">
+                <p class="text-lg mb-6 leading-relaxed">
+                    Volcanic eruptions are driven by **gases** that are dissolved in the magma, much like carbonation in a soda bottle. When the magma rises toward the Earth's surface, the pressure drops, allowing the gases to expand rapidly.
+                </p>
+                
+                <!-- Viscosity Callout -->
+                <div class="bg-yellow-50 p-6 rounded-lg shadow-md mb-6">
+                    <h4 class="text-xl font-bold text-yellow-700 mb-3">Magma Viscosity is Key</h4>
+                    <p class="text-sm mb-4 text-yellow-600">Viscosity is the magma's resistance to flow (thickness).</p>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <p class="text-base font-semibold">Low Viscosity (Runny Lava - Gentle)</p>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-green-500 h-3 rounded-full" style="width: 30%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-base font-semibold">High Viscosity (Thick Lava - Explosive)</p>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-red-500 h-3 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="text-lg leading-relaxed">
+                    High viscosity traps the gas, causing a massive, explosive pressure release (like in Composite Volcanoes). Low viscosity allows gas to escape easily, leading to relatively gentle lava flows.
+                </p>
+            </div>
+
+            <!-- Eruption Comparison SVG Diagram -->
+            <div class="bg-white p-6 rounded-xl volcano-visual order-1 md:order-2 shadow-xl placeholder-eruption-comp">
+                <svg viewBox="0 0 500 250" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Gentle Flow (Left) -->
+                    <rect x="20" y="10" width="220" height="230" rx="10" fill="#cc3300" opacity="0.1" />
+                    <text x="130" y="35" text-anchor="middle" fill="#fff" font-size="20">GENTLE FLOW (Low Viscosity)</text>
+
+                    <!-- Shield-like base -->
+                    <path d="M30 200 C 60 210, 180 210, 230 200" fill="#654321" />
+                    <!-- Lava flow -->
+                    <path d="M130 150 Q 150 180 180 200" fill="#FF8C00" />
+                    <circle cx="130" cy="150" r="10" fill="#FF4500" />
+                    <text x="50" y="170" fill="#fff" font-size="14">Lava runs easily</text>
+
+                    <!-- Explosive Eruption (Right) -->
+                    <rect x="260" y="10" width="220" height="230" rx="10" fill="#cc3300" opacity="0.3" />
+                    <text x="370" y="35" text-anchor="middle" fill="#fff" font-size="20">EXPLOSIVE (High Viscosity)</text>
+
+                    <!-- Steep Cone -->
+                    <path d="M330 200 L370 100 L410 200 Z" fill="#444" />
+                    <!-- Explosion cloud -->
+                    <path d="M370 100 Q 300 50 370 0 Q 440 50 370 100 Z" fill="#999" opacity="0.8" />
+                    <text x="450" y="80" fill="#fff" font-size="14">Gases trapped, erupts violently</text>
+                </svg>
+                <p class="text-center text-sm mt-3 text-white font-semibold">
+                    <strong class="text-yellow-300">Visual Key:</strong> Comparison of gentle lava flows (low viscosity) and violent ash columns (high viscosity).
+                </p>
+            </div>
+        </div>
+
+        <!-- Pyroclastic Flow Image (Using the original placeholder aesthetic with text) -->
+        <div class="max-w-4xl mx-auto mt-16 text-center">
+            <div class="bg-white p-6 rounded-xl volcano-visual shadow-xl placeholder-pyroclastic h-64 flex items-center justify-center">
+                <div class="text-center text-white">
+                    <p class="text-4xl font-extrabold mb-2">PYROCLASTIC FLOW</p>
+                    <p class="text-xl">A rapidly moving, superheated cloud of gas and volcanic debris. (Diagram Placeholder)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 4. India Focus and Fun Facts Section -->
+    <section id="india" class="py-16 lg:py-24 bg-gray-100">
+        <h3 class="text-4xl font-extrabold text-center mb-12 section-title text-gray-900">
+            4. Focus on India and Fun Facts
+        </h3>
+        
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12">
+            
+            <!-- Volcanoes in India -->
+            <div class="bg-white p-8 rounded-xl shadow-lg border-b-4 border-indigo-500">
+                <h4 class="text-3xl font-bold text-indigo-700 mb-4 flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-3 text-indigo-500" viewBox="0 0 20 20" fill="currentColor">
+                      <path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v2.105a1 1 0 01-.699.95l-2.094.698a1 1 0 00-.573.914v3.134c0 .354.195.698.544.872l1.636.818c.35.174.55.518.55.872V15a1 1 0 01-1 1H8a1 1 0 01-1-1v-2.105a1 1 0 01.699-.95l2.094-.698a1 1 0 00.573-.914V7.151a1 1 0 00-.544-.872L8.528 5.461a1 1 0 01-.55-.872V2a1 1 0 01.699-.95l2.094-.698zm-2.094 0l.004-.002zm1.047.698L10 2.45v-.704l-.004-.002zM15 13a1 1 0 00-1-1H6a1 1 0 000 2h8a1 1 0 001-1z" clip-rule="evenodd" />
+                    </svg>
+                    Volcanoes in India
+                </h4>
+                <div class="placeholder-barren p-3 rounded-lg mb-4 volcano-visual h-64 flex items-center justify-center">
+                    <!-- Simple Barren Island SVG Representation (Island Cone) -->
+                    <svg viewBox="0 0 400 200" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="0" y="0" width="400" height="200" fill="#4A4E69" />
+                        <!-- Ocean -->
+                        <rect x="0" y="100" width="400" height="100" fill="#4C7895" />
+                        <!-- Island Base -->
+                        <path d="M100 150 Q200 100 300 150 L 300 200 L 100 200 Z" fill="#696969" />
+                        <!-- Cone -->
+                        <path d="M180 150 L200 100 L220 150 Z" fill="#999" />
+                        <text x="200" y="180" text-anchor="middle" fill="#fff" font-size="20">Barren Island</text>
+                    </svg>
+                </div>
+                <p class="mb-4 text-lg">
+                    India is mostly safe, but we do have one significant active volcano:
+                </p>
+                <div class="bg-indigo-50 p-4 rounded-lg border-l-4 border-indigo-500">
+                    <p class="font-bold text-xl text-indigo-900 mb-1">Barren Island, Andaman Sea</p>
+                    <p class="text-indigo-700">
+                        This is the **only confirmed active volcano** in South Asia. It is a stratovolcano that has erupted several times in recent decades.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Fun Facts -->
+            <div class="bg-white p-8 rounded-xl shadow-lg border-b-4 border-purple-500">
+                <h4 class="text-3xl font-bold text-purple-700 mb-4 flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-3 text-purple-500" viewBox="0 0 20 20" fill="currentColor">
+                      <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm-7-9a1 1 0 011-1h2.586L9 5.414 11.586 8H14a1 1 0 010 2h-2.586L10 11.414 7.414 9H5a1 1 0 01-1-1z" clip-rule="evenodd" />
+                    </svg>
+                    Volcano Fun Facts
+                </h4>
+                <ul class="space-y-3 pt-4">
+                    <li class="flex items-start">
+                        <span class="text-purple-500 font-bold text-xl mr-3">&bull;</span>
+                        <span class="text-gray-700">**Biggest:** The largest volcano on Earth is **Mauna Loa** in Hawaii. It's taller than Mount Everest if measured from its ocean base.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-purple-500 font-bold text-xl mr-3">&bull;</span>
+                        <span class="text-gray-700">**Dormant Life:** Volcanoes can be **active**, **dormant**, or **extinct**. Dormant ones are just sleeping!</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-purple-500 font-bold text-xl mr-3">&bull;</span>
+                        <span class="text-gray-700">**Submarine Volcanoes:** Most of the world's volcanic activity occurs underwater, completely hidden from view.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Image Gallery Section (Now with detailed SVG illustrations) -->
+    <section id="gallery" class="py-16 lg:py-24 bg-white">
+        <h3 class="text-4xl font-extrabold text-center mb-12 section-title text-gray-900">
+            5. Volcano Image Gallery (Detailed Illustrations)
+        </h3>
+        <div class="max-w-7xl mx-auto px-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- 1. Active Lava Flow (Detailed SVG) -->
+            <div class="bg-gray-50 p-4 rounded-xl shadow-md volcano-visual placeholder-strato">
+                <div class="gallery-svg-container overflow-hidden">
+                    <svg viewBox="0 0 400 250" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Background Mountain -->
+                        <path d="M0 250 L100 150 Q200 100 300 150 L400 250 Z" fill="#654321" />
+                        <!-- Lava River Bed -->
+                        <path d="M150 250 C 180 200, 250 200, 280 250 Z" fill="#444" />
+                        <!-- Lava Flow (Orange/Yellow) -->
+                        <path d="M170 250 C 190 220, 240 220, 260 250 Z" fill="#FF8C00" />
+                        <path d="M180 250 C 200 230, 230 230, 250 250 Z" fill="#FFD700" />
+                        <!-- Hotspots/Cracks -->
+                        <circle cx="215" cy="245" r="3" fill="#FFF" />
+                        <line x1="185" y1="240" x2="195" y2="240" stroke="#FFF" stroke-width="2" />
+                        
+                        <text x="200" y="50" text-anchor="middle" fill="#FFFFFF" font-size="20">Active Lava Flow</text>
+                    </svg>
+                </div>
+                <p class="text-center text-sm text-white font-semibold pt-3">A slow-moving, intensely hot lava stream (Pāhoehoe style).</p>
+            </div>
+            
+            <!-- 2. Volcanic Ash Cloud (Detailed SVG) -->
+            <div class="bg-gray-50 p-4 rounded-xl shadow-md volcano-visual placeholder-eruption-comp">
+                 <div class="gallery-svg-container overflow-hidden">
+                    <svg viewBox="0 0 400 250" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Volcano Cone -->
+                        <path d="M150 250 L200 150 L250 250 Z" fill="#444" />
+                        <!-- Ash Plume (Multiple smoky layers) -->
+                        <path d="M200 150 Q 150 100, 180 50 Q 200 0, 220 50 Q 250 100, 200 150 Z" fill="#A9A9A9" opacity="0.8" />
+                        <path d="M200 150 Q 250 100, 220 50 Q 200 20, 180 50 Q 150 100, 200 150 Z" fill="#808080" opacity="0.7" />
+                        <path d="M180 50 Q 100 0, 200 -50 Q 300 0, 220 50 Z" fill="#696969" opacity="0.9" />
+                        
+                        <text x="200" y="25" text-anchor="middle" fill="#FFFFFF" font-size="20">Explosive Ash Cloud</text>
+                        <text x="200" y="200" text-anchor="middle" fill="#FFFFFF" font-size="14">Stratospheric Plume</text>
+                    </svg>
+                </div>
+                <p class="text-center text-sm text-white font-semibold pt-3">A column of hot ash and gases rising high into the atmosphere.</p>
+            </div>
+            
+            <!-- 3. Volcano Caldera Lake (Detailed SVG) -->
+            <div class="bg-gray-50 p-4 rounded-xl shadow-md volcano-visual placeholder-tectonic">
+                 <div class="gallery-svg-container overflow-hidden">
+                    <svg viewBox="0 0 400 250" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Outer Rim of Crater -->
+                        <path d="M0 250 L50 100 Q200 50 350 100 L400 250 Z" fill="#3CB371" />
+                        <!-- Lake Surface (Caldera) -->
+                        <ellipse cx="200" cy="180" rx="120" ry="40" fill="#4682B4" />
+                        <!-- Lake Edge Detail -->
+                        <ellipse cx="200" cy="175" rx="115" ry="35" fill="#5F9EA0" />
+                        <!-- Small Central Peak (Post-caldera cone) -->
+                        <path d="M190 180 L200 150 L210 180 Z" fill="#8B4513" />
+                        
+                        <text x="200" y="20" text-anchor="middle" fill="#FFFFFF" font-size="20">Volcano Caldera Lake</text>
+                        <text x="200" y="230" text-anchor="middle" fill="#FFFFFF" font-size="14">Water fills the collapsed crater</text>
+                    </svg>
+                </div>
+                <p class="text-center text-sm text-white font-semibold pt-3">A large crater filled with water after the volcano's summit collapses.</p>
+            </div>
+
+            <!-- 4. Submarine Vent (Conceptual Aesthetic) -->
+            <div class="bg-gray-50 p-4 rounded-xl shadow-md volcano-visual placeholder-shield h-48 flex items-center justify-center">
+                <div class="text-center text-white">
+                    <p class="text-xl font-bold mb-1">HYDROTHERMAL VENT</p>
+                    <p class="text-sm">Conceptual: Deep sea vents feeding mineral-rich water.</p>
+                </div>
+            </div>
+            
+            <!-- 5. Volcanologist at Work (Conceptual Aesthetic) -->
+            <div class="bg-gray-50 p-4 rounded-xl shadow-md volcano-visual placeholder-cinder h-48 flex items-center justify-center">
+                <div class="text-center text-white">
+                    <p class="text-xl font-bold mb-1">FIELD RESEARCH</p>
+                    <p class="text-sm">Conceptual: Scientists collecting gas and rock samples near a crater.</p>
+                </div>
+            </div>
+            
+            <!-- 6. Volcanic Lightning (Conceptual Aesthetic) -->
+            <div class="bg-gray-50 p-4 rounded-xl shadow-md volcano-visual placeholder-pyroclastic h-48 flex items-center justify-center">
+                <div class="text-center text-white">
+                    <p class="text-xl font-bold mb-1">VOLCANIC LIGHTNING</p>
+                    <p class="text-sm">Conceptual: Electrical discharge within the ash plume.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Action Section -->
+    <section class="py-16 bg-red-600 text-white">
+        <div class="max-w-4xl mx-auto text-center px-6">
+            <h4 class="text-3xl font-bold mb-4">Volcano Safety Tip</h4>
+            <p class="text-xl mb-6">
+                If you ever find yourself near a volcanic area, remember to listen to local authorities and know the evacuation routes. Stay safe and keep learning!
+            </p>
+            <a href="#definition" class="inline-block bg-white text-red-600 font-bold py-2 px-6 rounded-lg shadow-xl hover:bg-gray-200 transition duration-300">
+                Review the Basics
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-10">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8 text-center md:text-left">
+            <div>
+                <h5 class="text-xl font-bold text-[#d9534f] mb-2">Winners H. S. School</h5>
+                <p class="text-sm text-gray-400">Kollam, Kerala, India</p>
+                <p class="text-sm text-gray-400">Empowering future scientists and thinkers.</p>
+            </div>
+            
+            <div>
+                <h5 class="text-lg font-semibold text-gray-300 mb-2">Quick Links</h5>
+                <ul class="space-y-1 text-sm text-gray-400">
+                    <li><a href="#definition" class="hover:text-red-400">Volcano Definition</a></li>
+                    <li><a href="#types" class="hover:text-red-400">Types of Volcanoes</a></li>
+                    <li><a href="#mechanics" class="hover:text-red-400">How They Erupt</a></li>
+                    <li><a href="#india" class="hover:text-red-400">India Focus</a></li>
+                    <li><a href="#gallery" class="hover:text-red-400">Gallery</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h5 class="text-lg font-semibold text-gray-300 mb-2">Educational Goal</h5>
+                <p class="text-sm text-gray-400">
+                    This portal provides detailed, high-quality content to enhance student understanding of geological phenomena.
+                </p>
+            </div>
+        </div>
+        <div class="border-t border-gray-700 mt-8 pt-6 text-center text-sm text-gray-500">
+            &copy; 2024 Winners Higher Secondary School. All Rights Reserved. Educational Resource.
+        </div>
+    </footer>
+
+</body>
+</html>
